@@ -52,3 +52,12 @@ PixmapUnshareSlavePixmap
 /usr/share/fonts/X11/misc,/usr/share/fonts/X11/cyrillic,/usr/share/fonts/X11/100dpi/:unscaled,/usr/share/fonts/X11/75dpi/:unscaled,/usr/share/fonts/X11/Type1,/usr/share/fonts/X11/100dpi,/usr/share/fonts/X11/75dpi,built-ins
 
 Ah.... it's built into the Xorg binary!
+Download the source with: apt source xorg `
+The changelog has: 
+    + Update the font paths for misc, cyrillic, Type1, 100dpi, and 75dpi fonts
+      to be /usr/share/fonts/X11 rather than /usr/lib/X11/fonts
+
+So it turns out this is a hard-coded compile configuration setting, which for Debian is:
+debian/rules.flags:	--with-default-font-path="/usr/share/fonts/X11/misc,/usr/share/fonts/X11/cyrillic,/usr/share/fonts/X11/100dpi/:unscaled,/usr/share/fonts/X11/75dpi/:unscaled,/usr/share/fonts/X11/Type1,/usr/share/fonts/X11/100dpi,/usr/share/fonts/X11/75dpi,built-ins" \
+
+So really I think that the mistake is that the package should include these fonts as dependencies.

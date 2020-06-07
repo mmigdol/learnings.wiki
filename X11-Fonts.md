@@ -31,3 +31,5 @@ Stumbled on [this post](https://superuser.com/questions/1324258/understanding-wh
 >   /usr/share/fonts/X11/misc,/usr/share/fonts/X11/cyrillic,/usr/share/fonts/X11/100dpi/:unscaled,/usr/share/fonts/X11/75dpi/:unscaled,/usr/share/fonts/X11/Type1,/usr/share/fonts/X11/100dpi,/usr/share/fonts/X11/75dpi,built-ins
 
 These persist even if I remove the packages... 
+
+I often mix and match various parts of disributions, so wonder if that could be part of the problem?  I could always try a clean install in a VB to see if this is distribution-specific.

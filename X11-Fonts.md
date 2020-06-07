@@ -24,5 +24,5 @@ shows a bunch of references in various flatpaks, but, in retrospect, this error 
 
 So two thoughts... one is I could try a console login and start X manually, debug from there.  Other is to enable more verbose logging.  Let's try the latter.
 
-
+Stumbled on [this post](https://superuser.com/questions/1324258/understanding-where-x11-fonts-come-from) which pointed me to the "core bitmap fonts" packages.  Installing them got rid of the warning, but I'm still curious as to what as requesting them.
 

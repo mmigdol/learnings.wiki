@@ -12,6 +12,12 @@ Also not sure if I "should" have these fonts and don't, or if something incorrec
 
 So, what is looking for fonts here?   Not knowing anything about the X11 font system, I started off [here](https://en.wikibooks.org/wiki/Guide_to_X11/Fonts).  
 
+[/usr/bin/X11]> grep -ri /usr/share/fonts/X11`
+Binary file Xephyr matches
+Binary file Xwayland matches
+dh_installxfonts:	foreach my $parentdir ("$tmp/usr/share/fonts/X11/") {
+
+
 `fc-list` doesn't include them.
 They are not in /etc/fonts/fonts.conf
 Searching elsewhere in /etc doesn't show them.

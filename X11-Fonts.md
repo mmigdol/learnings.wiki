@@ -42,8 +42,13 @@ I often mix and match various parts of disributions, so wonder if that could be 
 
 https://www.reddit.com/r/archlinux/comments/16lr9e/what_do_i_need_xorgfontsdpi_for/
 
-[/usr/bin/X11]> grep -ri /usr/share/fonts/X11
+grep -ri /usr/share/fonts/X11
 Binary file Xephyr matches
 Binary file Xwayland matches
 dh_installxfonts:	foreach my $parentdir ("$tmp/usr/share/fonts/X11/") {
 
+strings Xorg | grep share
+PixmapUnshareSlavePixmap
+/usr/share/fonts/X11/misc,/usr/share/fonts/X11/cyrillic,/usr/share/fonts/X11/100dpi/:unscaled,/usr/share/fonts/X11/75dpi/:unscaled,/usr/share/fonts/X11/Type1,/usr/share/fonts/X11/100dpi,/usr/share/fonts/X11/75dpi,built-ins
+
+Ah.... it's built into the Xorg binary!

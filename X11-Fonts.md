@@ -1,4 +1,4 @@
-Wondering why I get font warnings like this in my log.  I hate random warnings and errors and when I have time here and there I try to get rid of them.  
+Wondering why I get font warnings like this in my log.  I hate random warnings and errors and when I have time here and there I try to get rid of them.  Oftentimes, these searches lead to a better understanding of all of the components involved.
 
 ```
 [     6.061] (WW) The directory "/usr/share/fonts/X11/cyrillic" does not exist.

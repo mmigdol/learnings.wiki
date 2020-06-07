@@ -33,3 +33,6 @@ Stumbled on [this post](https://superuser.com/questions/1324258/understanding-wh
 These persist even if I remove the packages... 
 
 I often mix and match various parts of disributions, so wonder if that could be part of the problem?  I could always try a clean install in a VB to see if this is distribution-specific.
+
+https://www.reddit.com/r/archlinux/comments/16lr9e/what_do_i_need_xorgfontsdpi_for/
+

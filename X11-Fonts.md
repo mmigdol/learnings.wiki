@@ -26,3 +26,8 @@ So two thoughts... one is I could try a console login and start X manually, debu
 
 Stumbled on [this post](https://superuser.com/questions/1324258/understanding-where-x11-fonts-come-from) which pointed me to the "core bitmap fonts" packages.  Installing them got rid of the warning, but I'm still curious as to what as requesting them.
 
+`xset q | grep -i font`
+> Font Path:
+>   /usr/share/fonts/X11/misc,/usr/share/fonts/X11/cyrillic,/usr/share/fonts/X11/100dpi/:unscaled,/usr/share/fonts/X11/75dpi/:unscaled,/usr/share/fonts/X11/Type1,/usr/share/fonts/X11/100dpi,/usr/share/fonts/X11/75dpi,built-ins
+
+These persist even if I remove the packages... 

@@ -3,6 +3,8 @@ sponge - waits for input to end before piping to file.  Useful for on-the-fly co
 JQ Recipes
 Output a CSV with selected fields, complete with header:
 https://github.com/stedolan/jq/issues/48#issuecomment-12398967
+or just use:
+https://www.npmjs.com/package/json2csv
 
 From JQ manpage:
 ```

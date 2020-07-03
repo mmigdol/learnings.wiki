@@ -18,3 +18,7 @@ From JQ manpage:
        The default search path is the search path given to the -L command-line option, else ["~/.jq", "$ORIGIN/../lib/jq", "$ORIGIN/../lib"].
        Null and empty string path elements terminate search path processing.
 ```
+
+# Bash:  read a CSV file 
+[Article](https://www.cyberciti.biz/faq/unix-linux-bash-read-comma-separated-cvsfile/)
+Note this doesn't handle "true" CSV (e.g. with quoted fields or commas within felds)
